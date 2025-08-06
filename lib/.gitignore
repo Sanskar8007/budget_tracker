@@ -1,0 +1,46 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_*.png
+
+# Visual Studio Code
+.vscode/
+
+# IntelliJ related
+*.iml
+.idea/
+
+# Android Studio
+android/.gradle/
+android/captures/
+
+# iOS related
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/.symlinks/
+ios/Runner.xcworkspace/
+
+# Xcode
+*.xcworkspace
+*.xcuserstate
+*.xcsettings
+*.xcodeproj
+DerivedData/
+*.hmap
+*.ipa
+
+# macOS
+macos/Flutter/ephemeral/
+
+# Windows
+windows/Flutter/ephemeral/
+
+# Web
+web/.dart_tool/
+
+# Others
+.env
+*.lock
