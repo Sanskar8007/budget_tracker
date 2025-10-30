@@ -1,11 +1,11 @@
 {
-    "name": "budget_tracker",
-    "short_name": "budget_tracker",
+    "name": "Keyword Search Agent",
+    "short_name": "Search Agent",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A simple app to tract ur budget",
+    "background_color": "#1976D2",
+    "theme_color": "#1976D2",
+    "description": "A web scraping agent that searches keywords and generates Excel sheets",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
